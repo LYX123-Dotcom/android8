@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">李银祥2024110519</string>
+    <string name="loading_city">正在读取城市列表…</string>
+    <string name="loading_weather">正在获取天气数据…</string>
+</resources>

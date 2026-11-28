@@ -1,0 +1,10 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- 本应用固定使用浅色界面，夜间也沿用同一套主题，避免深色背景与浅色控件不匹配 -->
+    <style name="Base.Theme.Android8" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryDark">@color/primary</item>
+        <item name="android:statusBarColor">@color/primary</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowBackground">@color/page_bg</item>
+    </style>
+</resources>
